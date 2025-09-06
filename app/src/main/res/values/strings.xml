@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Profil Mahasiswa</string>
+    <string name="mahasiswa_name">Raihan Esfandyka Suwandi</string>
+    <string name="mahasiswa_nim">24/543374/SV/25201</string>
+    <string name="mahasiswa_asal">Ngestiharjo, Kasihan, Bantul, Yogyakarta, Indonesia</string>
+    <string name="mahasiswa_prodi">Teknologi Rekayasa Perangkat Lunak</string>
+    <string name="mahasiswa_linkedin">linkedin.com/in/raihan-esfandyka-suwandi-461645321</string>
+    <string name="hobi_label">Hobi: </string>
+    <string name="mahasiswa_hobi">Fotografi, Bersepeda, Membaca, Gaming</string>
+    <string name="quote_label">Quote Favorit:</string>
+    <string name="mahasiswa_quote">"''Semua makhluk hebat dalam satu hal, tapi tidak dalam segala hal''" -Spongebob Squarepants</string>
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+</resources>
